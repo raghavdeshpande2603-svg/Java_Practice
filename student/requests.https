@@ -1,0 +1,7 @@
+POST http://localhost:8080/students
+Content-Type: application/json
+
+{
+    "name": "Aarav",
+    "prn": 12346
+}
